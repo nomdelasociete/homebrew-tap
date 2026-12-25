@@ -1,6 +1,6 @@
 cask "skilli" do
-  version "0.7.0,1641"
-  sha256 "66f2642ffaaa70987865c981547ed8ea6e48f8ee670cc96a7917f73235500586"
+  version "0.7.1,1646"
+  sha256 "18e500bf9e09394ef0aba8b7c55e19543beb1184d6fbbbce0fbacba1c0a0581f"
 
   url "https://github.com/nomdelasociete/skilli/releases/download/v#{version.csv.first}-#{version.csv.second}/skil.li-#{version.csv.first}-#{version.csv.second}.dmg"
   name "skil.li"
