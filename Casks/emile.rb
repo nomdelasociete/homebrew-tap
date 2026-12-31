@@ -1,6 +1,6 @@
 cask "emile" do
-  version "0.1.4,6"
-  sha256 "917e8c8f668a3bbb7085032f6a29b2c0125fd8df9d5039e2d768d88e0a5efa94"
+  version "0.1.5,7"
+  sha256 "626fcc4067a9acd5332612e8ff746cb8e690e13ec9e18ea837c9924ca0ad25bd"
 
   url "https://emile.email/downloads/emile-#{version.csv.first}-#{version.csv.second}.dmg"
   name "emile"
